@@ -1,0 +1,1 @@
+App needs to prompt user to scan a QR code.
