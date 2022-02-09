@@ -1,1 +1,1 @@
-![User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T05/QRHunter/blob/main/wiki_images/interface.drawio.png)User interface
+![User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T05/QRHunter/blob/main/wiki_images)User interface
