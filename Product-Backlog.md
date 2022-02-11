@@ -1,15 +1,137 @@
-* App needs to allow users to signup or sign into their players account using a username and password.
-* App needs to prompt user to scan a QR code.
-* App needs to prompt user to view their scanned QR codes.
-* App needs to prompt user to search for other players profile and location.
-* App needs to prompt user to view their ranking in the app.
-* App needs to prompt user to view their player profile.
-* App need to show the player's QR code and score and prompts user to see information about each QR code.
-* App need to show QR code information including the score, Location, the comment on it and the scanned picture if uploaded.
-*  App needs to show the highest score among all scanned QR codes, lowest score among all scanned QR codes , sum of all scanned QR codes and total number of QR codes scanned.
-* App need to allow user to open camera to scan the QR code and get it hash, Location and also need to allow user to store the scanned QR code along with a comment, location and the picture itself.
-* App needs to allow the user to have a choice to either just add the score of the QR code or save the picture with it as well.
-* App should allow the user to view his information including the username, contact information and device information.
-* App should allow the user to search for other players profile and prompt them to view player information.
-* Ap should allow user to view information about other players such as their total score, location, similarity with the player and something about him.
+US 01.01.01
+
+As a player, I want to add new QR codes to my account.
+
+US 01.02.01
+
+As a player, I want to see what QR codes I have added to my account.
+
+US 01.0X.01
+
+As a player, I want to remove QR codes from my account.
+
+US 01.0X.01
+
+As a player, I want to see my highest and lowest scoring QR codes.
+
+US 01.0X.01
+
+As a player, I want to see the sum of scores of QR codes that I have scanned.
+
+US 01.0X.01
+
+As a player, I want to see the total number of QR codes that I have scanned.
+
+US 01.0X.01
+
+As a player, I want to see other player’s profiles
+
+Game QR Codes
+
+US 02.0X.01
+
+As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.
+
+US 02.0X.01
+
+As a player, I want to be able to comment on QR codes.
+
+US 02.0X.01
+
+As a player, I want to be able to browse QR codes that I own.
+
+US 02.0X.01
+
+As a player, I want to be able to browse QR codes that other players have scanned.
+
+US 02.0X.01
+
+As a player, I want to see that other players have scanned the same QR code.
+
+
+Player QR Codes
+
+US 03.0X.01
+
+As a player, I want to be able to generate QR codes so that other players can scan my QR code to see my game status.
+
+US 03.0X.01
+
+As a player, I want to be able to generate a QR code so that I can log in to another device with the same account. 
+
+
+Player profile
+
+US 04.01.01
+
+As a player, I want a profile with a unique username and my contact information.
+
+US 04.0X.01 
+
+As a player, I do not want to log into my application using a username and password as my device can identify me.
+
+
+Searching
+
+US 05.01.01
+
+As a player, I want to search for other players by username.
+
+US 05.0X.01
+
+As a player, I want to search for nearby QR codes by using geolocation.
+
+
+Location
+
+US 06.01.01
+
+As a player, I want to see a map of geo-locations of nearby QR codes.
+
+
+Scoring
+
+US 07.0X.01
+
+As a player, I want to see game-wide high scores of all players.
+
+US 07.0X.01
+
+As a player, I want an estimate of my ranking for the highest scoring unique QR code.
+
+US 07.0X.01
+
+As a player, I want an estimate of my ranking for the total number of QR codes scanned.
+
+US 07.0X.01
+
+As a player, I want an estimate of my ranking for a total sum of scores of QR codes scanned.
+
+
+Privacy
+
+US 08.0X.01
+
+As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport.
+
+US 08.0X.01
+
+As a player, I want to be able to decline recording geolocation for privacy reasons.
+
+
+Owner
+
+US 09.0X.01 
+
+As an owner, I don’t want to store big images online.
+
+US 09.0X.01 
+
+As an owner, I want to be able to delete QR codes that are bad or malicious.
+
+US 09.0X.01 
+
+As an owner, I want to be able to delete players.
+
+
 
