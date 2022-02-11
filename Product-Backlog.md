@@ -1,40 +1,40 @@
 US 01.01.01
 
-As a player, I want to add new QR codes to my account.
+App needs to add new QR codes to my account.
 
 US 01.02.01
 
-As a player, I want to see what QR codes I have added to my account.
+App needs to show what QR codes I have added to my account.
 
 US 01.0X.01
 
-As a player, I want to remove QR codes from my account.
+App needs to remove QR codes from my account.
 
 US 01.0X.01
 
-As a player, I want to see my highest and lowest scoring QR codes.
+App needs to show my highest and lowest scoring QR codes.
 
 US 01.0X.01
 
-As a player, I want to see the sum of scores of QR codes that I have scanned.
+App needs to show the sum of scores of QR codes that I have scanned.
 
 US 01.0X.01
 
-As a player, I want to see the total number of QR codes that I have scanned.
+App needs to show the total number of QR codes that I have scanned.
 
 US 01.0X.01
 
-As a player, I want to see other player’s profiles
+App needs to show other player’s profiles
 
 Game QR Codes
 
 US 02.0X.01
 
-As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.
+App needs to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.
 
 US 02.0X.01
 
-As a player, I want to be able to comment on QR codes.
+App needs to enable user to be able to comment on QR codes.
 
 US 02.0X.01
 
