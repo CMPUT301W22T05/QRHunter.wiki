@@ -1,18 +1,18 @@
 **US 01.01.01**
 
-App needs to add new QR codes to player account.
+* App needs to add new QR codes to player account.
 
 **US 01.02.01**
 
-App needs to show what QR codes I have added to player account.
+* App needs to show what QR codes I have added to player account.
 
 **US 01.0X.01**
 
-App needs to remove QR codes from player account.
+* App needs to remove QR codes from player account.**
 
 **US 01.0X.01**
 
-App needs to show player highest and lowest scoring QR codes.
+* App needs to show player highest and lowest scoring QR codes.**
 
 **US 01.0X.01**
 
