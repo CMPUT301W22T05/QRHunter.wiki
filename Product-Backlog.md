@@ -1,3 +1,4 @@
+_**US 01.01.01 - 01.07.01**_
 **US 01.01.01**
 
 * App needs to add new QR codes to player account.
@@ -26,6 +27,8 @@
 
 * App needs to show other player’s profiles
 
+_**US 02.01.01 - 02.05.01**_
+
 **US 02.01.01**
 
 * App needs to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.
@@ -45,6 +48,7 @@
 **US 02.05.01**
 
 * App needs to allow players to see that other players have scanned the same QR code.
+_**US 03.01.01 - 03.02.01**_
 
 **US 03.01.01**
 
@@ -54,7 +58,7 @@
 
 * App needs to allow players to be able to generate a QR code so that player can log in to another device with the same account. 
 
-
+_**US 04.01.01 - 04.02.01**_
 **US 04.01.01**
 
 * App needs to allow players to have a profile with a unique username and my contact information.
@@ -63,7 +67,7 @@
 
 * App needs to remember the login username and password of a players(the device should recognize the player.
 
-
+_**US 05.01.01 - 05.02.01**_
 **US 05.01.01**
 
 * App needs to allow players to search for other players by username.
@@ -73,10 +77,11 @@
 * App needs to allow players to search for nearby QR codes by using geolocation.
 
 
-**US 06.01.01**
+_**US 06.01.01**_
 
 * App needs to allow players to see a map of geo-locations of nearby QR codes.
 
+_**US 01.01.01 - 07.04.01**_
 **US 07.01.01**
 
 * App needs to allow players to see game-wide high scores of all players.
@@ -93,6 +98,7 @@
 
 * App needs to allow players to see their estimate of ranking for a total sum of scores of QR codes scanned.
 
+_**US 08.01.01 - 08.02.01**_
 
 **US 08.01.01**
 
@@ -102,7 +108,7 @@
 
 * App needs to allow players to be able to decline recording geolocation for privacy reasons.
 
-
+ _**US 09.01.01 - 09.03.01**_
 **US 09.01.01**
 
 * App needs to allow owner to have a choice to store big images online or not.
