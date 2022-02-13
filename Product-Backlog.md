@@ -8,15 +8,15 @@
 
 **US 01.0X.01**
 
-* App needs to remove QR codes from player account.**
+* App needs to remove QR codes from player account.
 
 **US 01.0X.01**
 
-* App needs to show player highest and lowest scoring QR codes.**
+* App needs to show player highest and lowest scoring QR codes.
 
 **US 01.0X.01**
 
-App needs to show the sum of scores of QR codes that player have scanned.
+**App needs to show the sum of scores of QR codes that player have scanned.**
 
 **US 01.0X.01**
 
