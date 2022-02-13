@@ -83,9 +83,11 @@ _**US 05.01.01 - 05.02.01**_
 
 _**US 06.01.01**_
 
+
 * App needs to allow players to see a map of geo-locations of nearby QR codes.
 
-_**US 01.01.01 - 07.04.01**_
+
+_**US 07.01.01 - 07.04.01**_
 
 **US 07.01.01**
 
