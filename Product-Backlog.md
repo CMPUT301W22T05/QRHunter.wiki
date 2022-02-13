@@ -1,26 +1,26 @@
 **US 01.01.01**
 
-App needs to add new QR codes to my account.
+App needs to add new QR codes to player account.
 
 **US 01.02.01**
 
-App needs to show what QR codes I have added to my account.
+App needs to show what QR codes I have added to player account.
 
 **US 01.0X.01**
 
-App needs to remove QR codes from my account.
+App needs to remove QR codes from player account.
 
 **US 01.0X.01**
 
-App needs to show my highest and lowest scoring QR codes.
+App needs to show player highest and lowest scoring QR codes.
 
 **US 01.0X.01**
 
-App needs to show the sum of scores of QR codes that I have scanned.
+App needs to show the sum of scores of QR codes that player have scanned.
 
 **US 01.0X.01**
 
-App needs to show the total number of QR codes that I have scanned.
+App needs to show the total number of QR codes that player have scanned.
 
 **US 01.0X.01**
 
@@ -48,11 +48,11 @@ App needs to allow players to see that other players have scanned the same QR co
 
 **US 03.0X.01**
 
-App needs to allow players to be able to generate QR codes so that other players can scan my QR code to see my game status.
+App needs to allow players to be able to generate QR codes so that other players can scan players QR code to see player's game status.
 
 **US 03.0X.01**
 
-App needs to allow players to be able to generate a QR code so that I can log in to another device with the same account. 
+App needs to allow players to be able to generate a QR code so that player can log in to another device with the same account. 
 
 
 **US 04.01.01**
@@ -96,7 +96,7 @@ App needs to allow players to see their estimate of ranking for a total sum of s
 
 **US 08.0X.01**
 
-App needs to allow players to have a choice if they want the actual code recorded. E.g., so I can scan and score my vaccine passport.
+App needs to allow players to have a choice if they want the actual code recorded. E.g., so player can scan and score my vaccine passport.
 
 **US 08.0X.01**
 
