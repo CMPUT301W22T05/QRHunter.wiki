@@ -59,7 +59,7 @@ App needs to allow players to be able to generate a QR code so that I can log in
 
 App needs to allow players to have a profile with a unique username and my contact information.
 
-**US 04.0X.01 **
+**US 04.0X.01**
 
 App needs to remember the login username and password of a players(the device should recognize the player)
 
@@ -103,7 +103,7 @@ App needs to allow players to have a choice if they want the actual code recorde
 App needs to allow players to be able to decline recording geolocation for privacy reasons.
 
 
-**US 09.0X.01 **
+**US 09.0X.01**
 
 App needs to allow owner to have a choice to store big images online or not.
 
@@ -111,7 +111,7 @@ App needs to allow owner to have a choice to store big images online or not.
 
 App needs to allow owner to be able to delete QR codes that are bad or malicious.
 
-**US 09.0X.01 **
+**US 09.0X.01**
 
 App needs to allow owner to be able to delete players.
 
