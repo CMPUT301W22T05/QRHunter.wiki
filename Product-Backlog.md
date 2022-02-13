@@ -2,136 +2,118 @@
 
 App needs to add new QR codes to my account.
 
-US 01.02.01
+**US 01.02.01**
 
 App needs to show what QR codes I have added to my account.
 
-US 01.0X.01
+**US 01.0X.01**
 
 App needs to remove QR codes from my account.
 
-US 01.0X.01
+**US 01.0X.01**
 
 App needs to show my highest and lowest scoring QR codes.
 
-US 01.0X.01
+**US 01.0X.01**
 
 App needs to show the sum of scores of QR codes that I have scanned.
 
-US 01.0X.01
+**US 01.0X.01**
 
 App needs to show the total number of QR codes that I have scanned.
 
-US 01.0X.01
+**US 01.0X.01**
 
 App needs to show other player’s profiles
 
-Game QR Codes
-
-US 02.0X.01
+**US 02.0X.01**
 
 App needs to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.
 
-US 02.0X.01
+**US 02.0X.01**
 
 App needs to enable user to be able to comment on QR codes.
 
-US 02.0X.01
+**US 02.0X.01**
 
-As a player, I want to be able to browse QR codes that I own.
+App needs to show QR codes that a player own.
 
-US 02.0X.01
+**US 02.0X.01**
 
-As a player, I want to be able to browse QR codes that other players have scanned.
+App needs to allow players to browse QR codes that other players have scanned.
 
-US 02.0X.01
+**US 02.0X.01**
 
-As a player, I want to see that other players have scanned the same QR code.
+App needs to allow players to see that other players have scanned the same QR code.
 
+**US 03.0X.01**
 
-Player QR Codes
+App needs to allow players to be able to generate QR codes so that other players can scan my QR code to see my game status.
 
-US 03.0X.01
+**US 03.0X.01**
 
-As a player, I want to be able to generate QR codes so that other players can scan my QR code to see my game status.
-
-US 03.0X.01
-
-As a player, I want to be able to generate a QR code so that I can log in to another device with the same account. 
+App needs to allow players to be able to generate a QR code so that I can log in to another device with the same account. 
 
 
-Player profile
+**US 04.01.01**
 
-US 04.01.01
+App needs to allow players to have a profile with a unique username and my contact information.
 
-As a player, I want a profile with a unique username and my contact information.
+**US 04.0X.01 **
 
-US 04.0X.01 
-
-As a player, I do not want to log into my application using a username and password as my device can identify me.
+App needs to remember the login username and password of a players(the device should recognize the player)
 
 
-Searching
+**US 05.01.01**
 
-US 05.01.01
+App needs to allow players to search for other players by username.
 
-As a player, I want to search for other players by username.
+**US 05.0X.01**
 
-US 05.0X.01
-
-As a player, I want to search for nearby QR codes by using geolocation.
+App needs to allow players to search for nearby QR codes by using geolocation.
 
 
-Location
+**US 06.01.01**
 
-US 06.01.01
+App needs to allow players to see a map of geo-locations of nearby QR codes.
 
-As a player, I want to see a map of geo-locations of nearby QR codes.
+**US 07.0X.01**
 
+App needs to allow players to see game-wide high scores of all players.
 
-Scoring
+**US 07.0X.01**
 
-US 07.0X.01
+App needs to allow players to see their estimate of ranking for the highest scoring unique QR code.
 
-As a player, I want to see game-wide high scores of all players.
+**US 07.0X.01**
 
-US 07.0X.01
+App needs to allow players to see their estimate of ranking for the total number of QR codes scanned.
 
-As a player, I want an estimate of my ranking for the highest scoring unique QR code.
+**US 07.0X.01**
 
-US 07.0X.01
-
-As a player, I want an estimate of my ranking for the total number of QR codes scanned.
-
-US 07.0X.01
-
-As a player, I want an estimate of my ranking for a total sum of scores of QR codes scanned.
+App needs to allow players to see their estimate of ranking for a total sum of scores of QR codes scanned.
 
 
-Privacy
+**US 08.0X.01**
 
-US 08.0X.01
+App needs to allow players to have a choice if they want the actual code recorded. E.g., so I can scan and score my vaccine passport.
 
-As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport.
+**US 08.0X.01**
 
-US 08.0X.01
-
-As a player, I want to be able to decline recording geolocation for privacy reasons.
+App needs to allow players to be able to decline recording geolocation for privacy reasons.
 
 
-Owner
+**US 09.0X.01 **
 
-US 09.0X.01 
+App needs to allow owner to have a choice to store big images online or not.
 
-As an owner, I don’t want to store big images online.
+**US 09.0X.01** 
 
-US 09.0X.01 
+App needs to allow owner to be able to delete QR codes that are bad or malicious.
 
-As an owner, I want to be able to delete QR codes that are bad or malicious.
+**US 09.0X.01 **
 
-US 09.0X.01 
-
-As an owner, I want to be able to delete players.
+App needs to allow owner to be able to delete players.
 
 
 
