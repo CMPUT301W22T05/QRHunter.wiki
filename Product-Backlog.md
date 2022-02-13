@@ -16,11 +16,11 @@
 
 **US 01.0X.01**
 
-**App needs to show the sum of scores of QR codes that player have scanned.**
+* App needs to show the sum of scores of QR codes that player have scanned.
 
 **US 01.0X.01**
 
-App needs to show the total number of QR codes that player have scanned.
+* App needs to show the total number of QR codes that player have scanned.
 
 **US 01.0X.01**
 
