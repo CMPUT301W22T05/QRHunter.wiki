@@ -1,1 +1,1 @@
-[CRC Cards](https://github.com/CMPUT301W22T05/QRHunter/wiki/CRC-Cards)
+Crc Cards 
