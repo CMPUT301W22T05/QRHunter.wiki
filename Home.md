@@ -4,3 +4,5 @@ Welcome to the QRHunter wiki!
 
 
 [User Interface  and Storyboard Sequences](https://github.com/CMPUT301W22T05/QRHunter/wiki/User-Interface--and-Storyboard-Sequences)
+
+
