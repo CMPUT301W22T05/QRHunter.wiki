@@ -16,4 +16,6 @@ Welcome to our team (CMPUT301W22T05) wiki!
 ## Project Part3 
 ## Project Part4
 
+# Acknowledgement
+* Rebecca Walton -- our product manager who offers us kind help
 
