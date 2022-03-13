@@ -1,7 +1,6 @@
 Welcome to our team (CMPUT301W22T05) wiki!
 
-# Team Introduction:
-## Rahul Singh
+# Team Introduction:Rahul Singh
 Wenhao You
 Sun Ning
 Xuantong Ma
