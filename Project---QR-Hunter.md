@@ -1,4 +1,4 @@
-Welcome to the QRHunter wiki!
+Welcome to our team (CMPUT301W22T05) wiki!
 
 [Product backlog](https://github.com/CMPUT301W22T05/QRHunter/wiki/Product-Backlog)
 
