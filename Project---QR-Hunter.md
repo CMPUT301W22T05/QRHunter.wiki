@@ -14,7 +14,7 @@ Welcome to our team (CMPUT301W22T05) wiki!
 1. [User Interface  and Storyboard Sequences](https://github.com/CMPUT301W22T05/QRHunter/wiki/User-Interface--and-Storyboard-Sequences)
 3. [CRC Cards](https://github.com/CMPUT301W22T05/QRHunter/wiki/CRC-cards)
 ## Project Part3
-1. database setting
+1. Database setting
 2. Signup activity
 3. Login activity
 4. Scanning QR code
