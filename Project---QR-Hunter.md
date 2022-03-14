@@ -13,7 +13,14 @@ Welcome to our team (CMPUT301W22T05) wiki!
 1. [Product backlog](https://github.com/CMPUT301W22T05/QRHunter/wiki/Product-Backlog)
 1. [User Interface  and Storyboard Sequences](https://github.com/CMPUT301W22T05/QRHunter/wiki/User-Interface--and-Storyboard-Sequences)
 3. [CRC Cards](https://github.com/CMPUT301W22T05/QRHunter/wiki/CRC-cards)
-## Project Part3 
+## Project Part3
+1. database setting
+2. Signup activity
+3. Login activity
+4. Scanning QR code
+5. The basic format of the ranking
+6. The basic format of the player profile
+7. The map
 ## Project Part4
 
 # Acknowledgement
