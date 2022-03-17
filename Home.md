@@ -22,6 +22,7 @@ Welcome to our team (CMPUT301W22T05) wiki!
 5. The basic format of the ranking
 6. The basic format of the player profile
 7. The map
+8. Test case for all the runnable activity
 ## Project Part4
 
 # Acknowledgement
