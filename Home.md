@@ -8,6 +8,29 @@ Welcome to our team (CMPUT301W22T05) wiki!
 * Xibei Xie
 * Gemmary Chang
 
+# Team Meetings and Sprint Planning
+## 22 February, 2022
+### Team Meetings and Work distribution for Project 3 
+1. Gemmary Chang, Xuantong Ma - correction for the CRC cards based on the feedback
+2. Wenhao You, Rahul Singh - correction for product backlog and the to-do list based on the feedback
+3. Sun Ning ,Xibei Xie - correction for User- interface and the to-do list based on the feedback
+
+## 28 February, 2022
+### Work distribution and workshop on how to use GitHub for workflow and discord to communicate
+
+1. Xibei Xie, Xuantong Ma - database, storing user data for the session , login and sign up page,player profile , Player Menu
+2. Rahul Singh, Gemmary Chang - Scanning part, decode the hash and storing the Worth in the Database , Scanner view , Basic Layout of the Search Menu , Map for the Marker of the player's Qr codes and basic layout for searching a player.
+3. Sun Ning ,Wenhao You - Make a separate Database for Qwner,Qwner Menu , Part of Player Profile and Player Menu
+
+## 5 March, 2022
+### Connect Individual Page , fixing Bugs 
+
+## 12th March 2022
+### Final check and distribution for other parts 
+1. Xibei Xie, Xuantong Ma - Test Cases for different Pages 
+2. Rahul Singh, Gemmary Chang - UML and comments and Javadoc for Search and Scanning classes
+3. Sun Ning ,Wenhao You - commenting and documenting code for project part 3
+
 # Project Progress
 ## Project Part2 - Preparation
 1. [Product backlog](https://github.com/CMPUT301W22T05/QRHunter/wiki/Product-Backlog)
