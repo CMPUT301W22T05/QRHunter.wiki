@@ -21,9 +21,6 @@ Welcome to our team (CMPUT301W22T05) wiki!
 7. [Details about 2022/03/12 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-03-12)
 8. [Details about 2022/03/14 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-03-14)
 
-## 5 March, 2022
-### Connect Individual Page , fixing Bugs 
-
 ## 12 March, 2022
 ### Final check and distribution for other parts 
 1. Xibei Xie, Xuantong Ma - Test Cases for different Pages 
