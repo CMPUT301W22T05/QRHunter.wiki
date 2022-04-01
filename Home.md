@@ -20,12 +20,9 @@ Welcome to our team (CMPUT301W22T05) wiki!
 6. [Details about 2022/03/05 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-03-05)
 7. [Details about 2022/03/12 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-03-12)
 8. [Details about 2022/03/14 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-03-14)
+9. [Details about 2022/03/19 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-03-19)
 
 
-## 14 March, 2022
-### Design new interfaces to meet customers' needs and reassign jobs
-1. Gemmary Chang - decide to withdraw CMPUT 301
-2. Others - reassign our jobs in the next project
 
 ## 19 March, 2022
 ### Improve and optimize the functions
