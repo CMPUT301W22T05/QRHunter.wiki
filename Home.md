@@ -15,6 +15,9 @@ Welcome to our team (CMPUT301W22T05) wiki!
 1. [Details about 2022/02/01 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-02-01)
 2. [Details about 2022/02/10 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-02-10)
 3. [Details about 2022/02/13 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-02-13)
+4. [Details about 2022/02/22](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-02-22)
+5. [Details about 2022/02/28 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-02-28)
+
 ## 22 February, 2022
 ### Team Meetings and Work distribution for Project 3 
 1. Gemmary Chang, Xuantong Ma - correction for the CRC cards based on the feedback
