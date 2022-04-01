@@ -29,10 +29,11 @@ Welcome to our team (CMPUT301W22T05) wiki!
 1. Assigned team name: CMPUT301W22T05
 2. Class project name: QRHunter
 3. Make [a public git reporsitory](https://github.com/CMPUT301W22T05/QRHunter) that is accessible at all times to team members, the TAs, and the instructor via GitHub
-4. Send our URL to our course instructer
+4. Create a [team.txt ](https://github.com/CMPUT301W22T05/QRHunter/blob/main/doc/team.txt) file about our team in doc/
+5. Send our URL to our course instructer
 ## Project Part2 - Preparation
 1. [Product backlog](https://github.com/CMPUT301W22T05/QRHunter/wiki/Product-Backlog)
-1. [User Interface  and Storyboard Sequences](https://github.com/CMPUT301W22T05/QRHunter/wiki/User-Interface--and-Storyboard-Sequences)
+2. [User Interface  and Storyboard Sequences](https://github.com/CMPUT301W22T05/QRHunter/wiki/User-Interface--and-Storyboard-Sequences)
 3. [CRC Cards](https://github.com/CMPUT301W22T05/QRHunter/wiki/CRC-cards)
 4. [UML](https://github.com/CMPUT301W22T05/QRHunter/wiki/UML)
 ## Project Part3 - Half Way
