@@ -31,6 +31,20 @@ Welcome to our team (CMPUT301W22T05) wiki!
 2. Rahul Singh, Gemmary Chang - UML and comments and Javadoc for Search and Scanning classes
 3. Sun Ning ,Wenhao You - commenting and documenting code for project part 3
 
+## 14th March 2022
+### Design new interfaces to meet customers' needs and reassign jobs
+1. Gemmary Chang - decide to withdraw CMPUT 301
+2. Others - reassign our jobs in the next project
+
+## 19th March 2022
+### Improve and optimize the functions
+1. Xibei Xie - Search function
+2. Xuantong Ma - Ranking List
+3. Rahul Singh - Player Profile and Map
+4. Wenhao You - Total scores displayed in owner menu
+5. Ning Sun - Personal scores desplayed for each owner
+
+
 # Project Progress
 ## Project Part2 - Preparation
 1. [Product backlog](https://github.com/CMPUT301W22T05/QRHunter/wiki/Product-Backlog)
