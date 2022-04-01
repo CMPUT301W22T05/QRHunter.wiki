@@ -9,7 +9,7 @@ Welcome to our team (CMPUT301W22T05) wiki!
 * Sun Ning
 * Xuantong Ma
 * Xibei Xie
-* Gemmary Chang * Leave 2022/03/14
+* Gemmary Chang (leave 2022/03/14)
 ***
 # Team Meetings and Sprint Planning
 1. [Details about 2022/02/01 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-02-01)
