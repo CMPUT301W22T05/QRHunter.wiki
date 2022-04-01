@@ -5,7 +5,7 @@ Welcome to our team (CMPUT301W22T05) wiki!
 ***
 # Team Introduction
 * Rahul Singh
-* Wenhao You
+* [Wenhao You](https://www.instagram.com/dr_ywh/)
 * Sun Ning
 * Xuantong Ma
 * Xibei Xie
