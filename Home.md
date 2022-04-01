@@ -13,6 +13,7 @@ Welcome to our team (CMPUT301W22T05) wiki!
 
 # Team Meetings and Sprint Planning
 ## 22 February, 2022
+[https://github.com/CMPUT301W22T05/QRHunter/wiki/test](https://github.com/CMPUT301W22T05/QRHunter/wiki/test)
 ### Team Meetings and Work distribution for Project 3 
 1. Gemmary Chang, Xuantong Ma - correction for the CRC cards based on the feedback
 2. Wenhao You, Rahul Singh - correction for product backlog and the to-do list based on the feedback
