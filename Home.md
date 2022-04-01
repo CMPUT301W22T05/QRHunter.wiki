@@ -24,8 +24,8 @@ Welcome to our team (CMPUT301W22T05) wiki!
 
 
 # Project Progress
-## Project Part0
-1. Set up team
+* Project Part0
+> Set up team
 ## Project Part1
 1. Assigned team name: CMPUT301W22T05
 2. Class project name: QRHunter
