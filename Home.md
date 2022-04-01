@@ -1,4 +1,5 @@
 Welcome to our team (CMPUT301W22T05) wiki!
+Start date:``
 
 # Team Introduction
 * Rahul Singh
