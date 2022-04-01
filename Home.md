@@ -23,16 +23,6 @@ Welcome to our team (CMPUT301W22T05) wiki!
 9. [Details about 2022/03/19 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-03-19)
 
 
-
-## 19 March, 2022
-### Improve and optimize the functions
-1. Xibei Xie - Search function
-2. Xuantong Ma - Ranking List
-3. Rahul Singh - Player Profile and Map
-4. Wenhao You - Total scores displayed in owner menu
-5. Ning Sun - Personal scores desplayed for each owner
-
-
 # Project Progress
 ## Project Part0
 1. Set up team
