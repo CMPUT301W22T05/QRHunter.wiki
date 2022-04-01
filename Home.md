@@ -2,7 +2,7 @@ Welcome to our team (CMPUT301W22T05) wiki!
 
 `Start date: 2022/01/21` 
 `Last modified: 2022/03/31`
-
+***
 # Team Introduction
 * Rahul Singh
 * Wenhao You
@@ -10,7 +10,7 @@ Welcome to our team (CMPUT301W22T05) wiki!
 * Xuantong Ma
 * Xibei Xie
 * Gemmary Chang
-
+***
 # Team Meetings and Sprint Planning
 1. [Details about 2022/02/01 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-02-01)
 2. [Details about 2022/02/10 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-02-10)
@@ -21,12 +21,10 @@ Welcome to our team (CMPUT301W22T05) wiki!
 7. [Details about 2022/03/12 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-03-12)
 8. [Details about 2022/03/14 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-03-14)
 9. [Details about 2022/03/19 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-03-19)
-
-
+***
 # Project Progress
 * Project Part0
-***
-Set up team
+ * Set up team
 ## Project Part1
 1. Assigned team name: CMPUT301W22T05
 2. Class project name: QRHunter
@@ -47,7 +45,7 @@ Set up team
 7. The map
 8. Test case for all the runnable activity
 ## Project Part4 - Final Checkpoint
-
+***
 # Acknowledgement
 * Rebecca Walton -- our product manager who offers us kind help
 
