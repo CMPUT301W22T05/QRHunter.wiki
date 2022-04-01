@@ -23,12 +23,12 @@ Welcome to our team (CMPUT301W22T05) wiki!
 9. [Details about 2022/03/19 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-03-19)
 ***
 # Project Progress
-* Project Part0
- * Set up team
+## Project Part 0
+1. Set up our team
 ## Project Part1
 1. Assigned team name: CMPUT301W22T05
 2. Class project name: QRHunter
-3. Make a public [git reporsitory](https://github.com/CMPUT301W22T05/QRHunter) that is accessible at all times to team members, the TAs, and the instructor via GitHub
+3. Make [a public git reporsitory](https://github.com/CMPUT301W22T05/QRHunter) that is accessible at all times to team members, the TAs, and the instructor via GitHub
 4. Send our URL to our course instructer
 ## Project Part2 - Preparation
 1. [Product backlog](https://github.com/CMPUT301W22T05/QRHunter/wiki/Product-Backlog)
