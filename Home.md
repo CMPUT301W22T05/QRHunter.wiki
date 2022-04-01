@@ -46,6 +46,11 @@ Welcome to our team (CMPUT301W22T05) wiki!
 
 
 # Project Progress
+## Project Part1
+1. Assigned team name: CMPUT301W22T05
+2. Class project name: QRHunter
+3. Make a public [git reporsitory](https://github.com/CMPUT301W22T05/QRHunter) that is accessible at all times to team members, the TAs, and the instructor via GitHub
+4. Send our URL to our course instructer
 ## Project Part2 - Preparation
 1. [Product backlog](https://github.com/CMPUT301W22T05/QRHunter/wiki/Product-Backlog)
 1. [User Interface  and Storyboard Sequences](https://github.com/CMPUT301W22T05/QRHunter/wiki/User-Interface--and-Storyboard-Sequences)
@@ -60,7 +65,7 @@ Welcome to our team (CMPUT301W22T05) wiki!
 6. The basic format of the player profile
 7. The map
 8. Test case for all the runnable activity
-## Project Part4
+## Project Part4 - Final Checkpoint
 
 # Acknowledgement
 * Rebecca Walton -- our product manager who offers us kind help
