@@ -21,13 +21,6 @@ Welcome to our team (CMPUT301W22T05) wiki!
 7. [Details about 2022/03/12 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-03-12)
 8. [Details about 2022/03/14 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-03-14)
 
-## 22 February, 2022
-### Team Meetings and Work distribution for Project 3 
-1. Gemmary Chang, Xuantong Ma - correction for the CRC cards based on the feedback
-2. Wenhao You, Rahul Singh - correction for product backlog and the to-do list based on the feedback
-3. Sun Ning ,Xibei Xie - correction for User- interface and the to-do list based on the feedback
-
-
 ## 5 March, 2022
 ### Connect Individual Page , fixing Bugs 
 
