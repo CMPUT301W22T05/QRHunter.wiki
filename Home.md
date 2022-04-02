@@ -50,6 +50,11 @@ Welcome to our team (CMPUT301W22T05) wiki!
 7. The map
 8. Test case for all the runnable activity
 ## Project Part4 - Final Checkpoint
+1. Database improvement
+2. Login activity improvement by instructor's feedback
+3. Search function about location
+4. Ranking improvement
+5. Player profile improvement
 ***
 # Acknowledgement
 * Rebecca Walton -- our product manager who offers us kind help
