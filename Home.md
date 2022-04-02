@@ -41,7 +41,7 @@ Welcome to our team (CMPUT301W22T05) wiki!
 3. [CRC Cards](https://github.com/CMPUT301W22T05/QRHunter/wiki/CRC-cards)
 4. [UML](https://github.com/CMPUT301W22T05/QRHunter/wiki/UML)
 ## Project Part3 - Half Way
-1. [Database setting](https://console.firebase.google.com/project/cmput301-w22-team5-qrhunter/overview)
+1. [Database setting](https://github.com/CMPUT301W22T05/QRHunter/blob/main/doc/database_link.txt)
 2. Signup activity
 3. Login activity
 4. Scanning QR code
