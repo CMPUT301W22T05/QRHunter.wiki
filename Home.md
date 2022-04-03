@@ -1,4 +1,4 @@
-Welcome to our team (CMPUT301W22T05) wiki!
+_Welcome to our team (CMPUT301W22T05) wiki!_
 
 <img width="431" alt="ab3ki-652wo" src="https://user-images.githubusercontent.com/98568226/161412466-586e742b-225e-4dff-af21-f4c70ae8cafb.png">
 
