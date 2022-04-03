@@ -3,6 +3,8 @@ Welcome to our team (CMPUT301W22T05) wiki!
 `Start date: 2022/01/21` 
 
 `Last modified: 2022/03/31`
+<img width="431" alt="ab3ki-652wo" src="https://user-images.githubusercontent.com/98568226/161412466-586e742b-225e-4dff-af21-f4c70ae8cafb.png">
+
 ***
 # Team Introduction
 * [Rahul Singh](https://www.instagram.com/rs_univ/)
