@@ -38,7 +38,7 @@ _Welcome to our team (CMPUT301W22T05) wiki!_
 ## Project Part2 - Preparation
 1. [Product backlog](https://github.com/CMPUT301W22T05/QRHunter/wiki/Product-Backlog)
 2. [User Interface  and Storyboard Sequences](https://github.com/CMPUT301W22T05/QRHunter/wiki/User-Interface--and-Storyboard-Sequences)
-3. [CRC Cards (version 1)](https://github.com/CMPUT301W22T05/QRHunter/wiki/CRC-cards)
+3. [CRC Cards (version 1)](https://github.com/CMPUT301W22T05/QRHunter/wiki/CRC-cards-(version-1))
 4. [UML](https://github.com/CMPUT301W22T05/QRHunter/wiki/UML)
 ## Project Part3 - Half Way
 1. [Database setting](https://github.com/CMPUT301W22T05/QRHunter/blob/main/doc/database_link.txt)
