@@ -57,7 +57,7 @@ _Welcome to our team (CMPUT301W22T05) wiki!_
 5. Player profile improvement
 6. Interfaces improvement
 7. Backlog improvement
-8. CRC Cards improvement
+8. [CRC Cards improvement](https://github.com/CMPUT301W22T05/QRHunter/wiki/CRC-cards-(final-version))
 ***
 # Acknowledgement
 * Rebecca Walton -- our product manager who offers us kind help
