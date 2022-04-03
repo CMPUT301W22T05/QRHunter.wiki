@@ -1,3 +1,5 @@
+[Home page](https://github.com/CMPUT301W22T05/QRHunter/wiki)
+
 # _**US 01.01.01 - 01.07.01**_
 
 **US 01.01.01**
