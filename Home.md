@@ -25,6 +25,7 @@ Welcome to our team (CMPUT301W22T05) wiki!
 8. [Details about 2022/03/14 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-03-14)
 9. [Details about 2022/03/19 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-03-19)
 10. [Details about 2022/04/01 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-04-01)
+11. [Details about 2022/04/02 meeting](https://github.com/CMPUT301W22T05/QRHunter/wiki/Meeting-2022-04-02)
 ***
 # Project Progress
 ## Project Part 0
