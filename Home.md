@@ -60,6 +60,7 @@ _Welcome to our team (CMPUT301W22T05) wiki!_
 7. Product Backlog improvement
 8. [CRC Cards improvement](https://github.com/CMPUT301W22T05/QRHunter/wiki/CRC-cards-(final-version))
 9. [UML improvement](https://github.com/CMPUT301W22T05/QRHunter/blob/main/wiki_images/UML%20final%20version.png)
+10. Test cases completed
 ***
 # Acknowledgement
 * Rebecca Walton -- our product manager who offers us kind help
