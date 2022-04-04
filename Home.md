@@ -56,7 +56,7 @@ _Welcome to our team (CMPUT301W22T05) wiki!_
 3. Search function about location
 4. Ranking improvement
 5. Player profile improvement
-6. Interfaces improvement
+6. [Interface improvement](https://github.com/CMPUT301W22T05/QRHunter/wiki/Interface-with-comments-(final-version))
 7. Product Backlog improvement
 8. [CRC Cards improvement](https://github.com/CMPUT301W22T05/QRHunter/wiki/CRC-cards-(final-version))
 9. [UML improvement](https://github.com/CMPUT301W22T05/QRHunter/blob/main/wiki_images/UML%20final%20version.png)
