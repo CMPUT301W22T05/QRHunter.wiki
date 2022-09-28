@@ -9,7 +9,7 @@ _Welcome to our team (CMPUT301W22T05) wiki!_
 * [Ning Sun](https://www.instagram.com/snning2/)
 * [Xuantong Ma](https://www.instagram.com/qaq_mia/)
 * [Xibei Xie](https://www.instagram.com/xibeixie/)
-* [Gemmary Chang](https://www.instagram.com/gemc08/) (leave 2022/03/14)
+* [Gemmary Chang](https://www.instagram.com/gemc08/)
 
 [click here to check ccid](https://github.com/CMPUT301W22T05/QRHunter/blob/main/doc/team.txt)
 ***
